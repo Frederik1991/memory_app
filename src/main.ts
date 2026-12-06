@@ -1,3 +1,8 @@
 import "./styles/main.scss";
+import { renderStartPage } from "./pages/start-page";
 
-console.log("Memory App läuft");
+const app = document.querySelector<HTMLElement>("#app");
+
+if (app) {
+  renderStartPage(app);
+}
