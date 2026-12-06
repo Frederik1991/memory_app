@@ -1,8 +1,13 @@
 import "./styles/main.scss";
 import { renderStartPage } from "./pages/start-page";
 
-const app = document.querySelector<HTMLElement>("#app");
+const CONTENT = document.getElementById("app") as HTMLElement;
 
-if (app) {
-  renderStartPage(app);
+/**
+ * Starts the app and shows the start page.
+ */
+function init(): void {
+  CONTENT.innerHTML = renderStartPage();
 }
+
+init();
