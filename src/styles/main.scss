@@ -1,8 +1,17 @@
-$backgroundcolor: #303131;
+@use "variables" as *;
 
 body {
     margin: 0;
     background-color: $backgroundcolor;
     color: white;
     font-family: sans-serif;
+}
+
+.start-page__button{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    background-color: $secondary-yelollow;
+    border: none;
+    cursor: pointer;
 }
