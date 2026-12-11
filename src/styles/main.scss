@@ -1,4 +1,5 @@
 @use "variables" as *;
+@use "fonts";
 
 body {
     margin: 0;
@@ -12,6 +13,24 @@ body {
     align-items: center;
     gap: 24px;
     background-color: $secondary-yelollow;
+    color: $text-dark;
     border: none;
     cursor: pointer;
+}
+
+.start-page__subtitle {
+    font-family: $font-text;
+    font-size: 48px;
+    font-weight: 400;
+    color: $text-white;
+    margin: 0;
+}
+
+.start-page__title {
+    fontfamily: $font-title;
+    font-size: 140px;
+    font-weight: 700;
+    line-height: 1;
+    color: $text-white;
+    margin: 0;
 }
