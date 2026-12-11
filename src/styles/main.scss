@@ -27,10 +27,19 @@ body {
 }
 
 .start-page__title {
-    fontfamily: $font-title;
+    font-family: $font-title;
     font-size: 140px;
     font-weight: 700;
     line-height: 1;
     color: $text-white;
     margin: 0;
+}
+
+.start-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 84px;
+    min-height: 100vh;
 }
