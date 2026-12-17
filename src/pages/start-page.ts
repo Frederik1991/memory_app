@@ -12,11 +12,17 @@ export function renderStartPage(): string {
       <p class="start-page__subtitle">It's play time.</p>
       <h1 class="start-page__title">Ready to play?</h1>
     </header>
-      <button class="start-page__button" type="button">
-      <img src="${controllerIcon}">
-      <span>Play</span>
-      <img src="${arrowIcon}">
-      </button>
+      ${renderPlayButton()}
     </main>
+  `;
+}
+
+function renderPlayButton(): string {
+  return `
+  <button class="start-page__button" type="button">
+  <img class="start-page__button-icon" src="${controllerIcon}" alt="">
+      <span>Play</span>
+      <img class="start-page__button-arrow" src="${arrowIcon}" alt="">
+  </button>
   `;
 }
