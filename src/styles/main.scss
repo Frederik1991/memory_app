@@ -13,6 +13,7 @@ body {
     &-icon {
         width: 44px;
         height: 32px;
+        transform: rotate(-37.42deg);
     }
 
     &-arrow {
@@ -27,6 +28,21 @@ body {
     color: $text-dark;
     border: none;
     cursor: pointer;
+    padding: 20px;
+    font-family: $font-title;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.start-page__background-icon {
+    position: absolute;
+    left: 0px;
+    bottom: 10px;
+    width: 414px;
+    height: auto;
+    z-index: -1;
+    pointer-events: none;
 }
 
 .start-page__subtitle {

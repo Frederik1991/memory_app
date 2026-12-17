@@ -1,5 +1,6 @@
 import controllerIcon from "../assets/icons/controller.svg";
 import arrowIcon from "../assets/icons/arrow.svg";
+import backgroundIcon from "../assets/icons/controller-background.svg";
 
 /**
  * Returns the HTML of the start page.
@@ -7,7 +8,7 @@ import arrowIcon from "../assets/icons/arrow.svg";
 export function renderStartPage(): string {
   return `
     <main class="start-page">
-    <img class="start-page__background-icon" src="${controllerIcon}">
+    <img class="start-page__background-icon" src="${backgroundIcon}">
     <header class="start-page__heading">
       <p class="start-page__subtitle">It's play time.</p>
       <h1 class="start-page__title">Ready to play?</h1>
