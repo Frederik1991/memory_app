@@ -9,6 +9,17 @@ body {
 }
 
 .start-page__button{
+
+    &-icon {
+        width: 44px;
+        height: 32px;
+    }
+
+    &-arrow {
+        width: 33px;
+        height: auto;
+    }
+
     display: flex;
     align-items: center;
     gap: 24px;
